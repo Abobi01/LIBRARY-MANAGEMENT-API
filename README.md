@@ -38,7 +38,7 @@ It follows the *MVC pattern* to keep models, controllers, and routes organized.
 1. *Clone the repository:*
 
 ```bash
-git clone https://github.com/nnejiifunanya5-Dev/LIBRARY-MANAGER-.git
+git clone https:https://github.com/Abobi01/LIBRARY-MANAGEMENT-API.git
 
 LIBRARYMANAGER/
 │
